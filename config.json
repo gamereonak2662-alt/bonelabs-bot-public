@@ -1,0 +1,32 @@
+﻿{
+    "host":  "bananasmp.net",
+    "port":  25565,
+    "version":  "1.21.11",
+    "auth":  "offline",
+    "username":  "",
+    "password":  "",
+    "server":  "lifesteal",
+    "shopEnabled":  true,
+    "shopSpeed":  8,
+    "maxCycles":  0,
+    "maxEmptyPurchases":  0,
+    "stopOnOutOfMoney":  false,
+    "rtpOnArrival":  true,
+    "rtpDelayMs":  2000,
+    "tpaAcceptFrom":  [
+
+                      ],
+    "tpaAcceptCommand":  "/tpaccept",
+    "tpaAcceptWithName":  true,
+    "trashBones":  false,
+    "trashBonesOnFail":  true,
+    "dropFailLimit":  3,
+    "autoRtpOnDropFail":  false,
+    "loginDelayMs":  2500,
+    "serverDelayMs":  1500,
+    "switchTimeoutMs":  25000,
+    "maxSwitchAttempts":  4,
+    "reconnectDelayMs":  8000,
+    "shopStartDelayMs":  3000,
+    "logChat":  true
+}

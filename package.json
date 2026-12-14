@@ -1,0 +1,18 @@
+{
+  "name": "bonebot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Headless BananaSMP bot: /register + /login, /server lifesteal, optional shop loop",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "bot": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "mineflayer": "^4.39.0",
+    "mineflayer-pathfinder": "^2.4.5"
+  }
+}
